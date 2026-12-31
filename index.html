@@ -304,6 +304,57 @@
     padding:16px 26px 22px;border-top:1px solid rgba(248,236,221,.22);color:#efddc9;font-weight:700;font-size:15px}
   .hours-strip b{color:#fff}
 
+
+  /* External samples: large typographic previews that open the full site */
+  .ext-preview{display:block;text-decoration:none;-webkit-user-drag:none}
+  .ext-hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:392px}
+  .ext-copy{padding:26px 40px 42px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+  .ext-copy h2{font-size:clamp(42px,5vw,64px);line-height:1.0;margin-bottom:16px}
+  .ext-copy p{color:var(--mut2);font-size:18px;max-width:24em;margin-bottom:26px}
+  .ext-art{position:relative;overflow:hidden;display:grid;place-items:center;min-height:300px}
+  .ext-strip strong{font-size:20px}
+  .th-signatory{--a:#c9a45c;--dark:#f4ead8;--soft:#1d2632;--paper:#131a23;--ink2:#e9e0cf;--mut2:#b3ab99}
+  .th-signatory .site-brand{color:#f4ead8}
+  .th-signatory .site-brand .glyph{background:transparent;border:1.5px solid var(--a);color:var(--a)}
+  .th-signatory .site-links{color:#d8cfba}
+  .th-signatory .site-cta{background:var(--a);color:#131a23}
+  .th-signatory .ext-copy h2{color:#f7efdd}
+  .th-signatory .ext-art{background:radial-gradient(420px 320px at 70% 30%,rgba(201,164,92,.22),transparent 65%),#0d131b}
+  .th-signatory .mono-big{font-family:"Cormorant Garamond",serif;font-size:250px;line-height:1;font-weight:600;
+    color:transparent;-webkit-text-stroke:1.5px rgba(201,164,92,.75)}
+  .th-signatory .sig{position:absolute;left:12%;right:8%;bottom:16%;width:80%}
+  .th-signatory .price-strip{border-color:rgba(244,234,216,.16);background:#0d131b}
+  .th-signatory .price-strip div{border-color:rgba(244,234,216,.16)}
+  .th-signatory .price-strip span{color:#b3ab99}
+  .th-signatory .price-strip strong{color:#f7efdd}
+  .th-kkhouse{--a:#e4572e;--dark:#0f3d31;--soft:#e3efe6;--paper:#f4f7f1;--ink2:#1d3a31;--mut2:#5d7268}
+  .th-kkhouse .site-brand{font-family:"Archivo",sans-serif;letter-spacing:-.01em}
+  .th-kkhouse .site-brand .glyph{background:var(--dark);color:#fff;border-radius:10px;
+    font-family:"Archivo",sans-serif;font-weight:800;font-size:15px}
+  .th-kkhouse .site-cta{border-radius:12px;font-family:"Archivo",sans-serif}
+  .th-kkhouse .ext-copy h2{font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:-.02em}
+  .th-kkhouse .ext-copy h2 em{font-style:normal;color:var(--a)}
+  .th-kkhouse .ext-art{background:
+    repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 1px,transparent 1px 56px),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 1px,transparent 1px 56px),#0f3d31}
+  .th-kkhouse .kk-big{font-family:"Archivo",sans-serif;font-weight:800;font-size:190px;line-height:.9;
+    letter-spacing:-.05em;color:#f4f7f1}
+  .th-kkhouse .kk-big em{font-style:normal;color:var(--a)}
+  .th-kkhouse .kk-dot{position:absolute;right:16%;bottom:18%;width:26px;height:26px;border-radius:50%;background:var(--lime)}
+  .th-kkhouse .price-strip{background:#fff}
+  @media (max-width:980px){
+    .ext-hero{grid-template-columns:1fr;min-height:0}
+    .ext-art{min-height:250px}
+    .th-signatory .mono-big{font-size:190px}
+    .th-kkhouse .kk-big{font-size:150px}
+  }
+  @media (max-width:760px){
+    .ext-copy{padding:8px 22px 28px}
+    .ext-art{min-height:220px}
+    .th-signatory .mono-big{font-size:160px}
+    .th-kkhouse .kk-big{font-size:128px}
+  }
+
   /* ---- Opened sample (demo overlay) ---- */
   .demo-overlay{position:fixed;inset:0;z-index:100;background:rgba(6,26,30,.62);backdrop-filter:blur(6px);display:none}
   .demo-overlay.open{display:block}
@@ -576,6 +627,8 @@
     .slide-actions{width:100%}
     .slide-actions .btn{flex:1}
     .car-hint{display:none}
+    .dots{gap:2px}
+    .dot{width:40px}
     .car-bottom{justify-content:center}
     .demo-sheet{inset:0;border-radius:0}
     .demo-top{padding:10px 12px;gap:8px}
@@ -744,12 +797,12 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="tag">Sample showroom</span>
-        <h2>Slide through 6 sample websites</h2>
-        <p>Each sample is a working concept site, built the way we would build yours. Slide through, then open one and try the booking, quote and menu buttons yourself.</p>
+        <h2>Slide through 8 sample websites</h2>
+        <p>Each sample is a working concept site, built the way we would build yours. Slide through, then open one to explore the full sample yourself.</p>
       </div>
       <div class="carousel reveal" id="carousel">
         <div class="car-top">
-          <p class="car-count"><strong id="carNow">1</strong> / 6&nbsp;&nbsp;<span id="carName">Skin Clinic</span></p>
+          <p class="car-count"><strong id="carNow">1</strong> / 8&nbsp;&nbsp;<span id="carName">Skin Clinic</span></p>
           <div class="car-arrows">
             <button type="button" class="car-btn" id="carPrev" aria-label="Previous sample">←</button>
             <button type="button" class="car-btn" id="carNext" aria-label="Next sample">→</button>
@@ -758,7 +811,7 @@
         <div class="car-viewport" id="carViewport" tabindex="0" aria-label="Sample websites carousel. Use left and right arrow keys, or swipe.">
           <div class="car-track" id="carTrack">
 
-        <article class="slide" data-sample="skin" aria-roledescription="slide" aria-label="1 of 6: Skin Clinic sample">
+        <article class="slide" data-sample="skin" aria-roledescription="slide" aria-label="1 of 8: Skin Clinic sample">
           <div class="slide-card">
             <div class="preview site th-skin" data-open="skin" aria-hidden="true">
               <span class="concept-chip">Concept Demo</span>
@@ -797,7 +850,7 @@
           </div>
         </article>
 
-        <article class="slide" data-sample="aesthetic" aria-roledescription="slide" aria-label="2 of 6: Aesthetic Clinic sample">
+        <article class="slide" data-sample="aesthetic" aria-roledescription="slide" aria-label="2 of 8: Aesthetic Clinic sample">
           <div class="slide-card">
             <div class="preview site th-aesthetic" data-open="aesthetic" aria-hidden="true">
               <span class="concept-chip">Concept Demo</span>
@@ -833,7 +886,7 @@
           </div>
         </article>
 
-        <article class="slide" data-sample="dental" aria-roledescription="slide" aria-label="3 of 6: Dental Clinic sample">
+        <article class="slide" data-sample="dental" aria-roledescription="slide" aria-label="3 of 8: Dental Clinic sample">
           <div class="slide-card">
             <div class="preview site th-dental" data-open="dental" aria-hidden="true">
               <span class="concept-chip">Concept Demo</span>
@@ -874,7 +927,7 @@
           </div>
         </article>
 
-        <article class="slide" data-sample="beauty" aria-roledescription="slide" aria-label="4 of 6: Beauty Salon sample">
+        <article class="slide" data-sample="beauty" aria-roledescription="slide" aria-label="4 of 8: Beauty Salon sample">
           <div class="slide-card">
             <div class="preview site th-beauty" data-open="beauty" aria-hidden="true">
               <span class="concept-chip">Concept Demo</span>
@@ -913,7 +966,7 @@
           </div>
         </article>
 
-        <article class="slide" data-sample="trades" aria-roledescription="slide" aria-label="5 of 6: Trades and Home Services sample">
+        <article class="slide" data-sample="trades" aria-roledescription="slide" aria-label="5 of 8: Trades and Home Services sample">
           <div class="slide-card">
             <div class="preview site th-trades" data-open="trades" aria-hidden="true">
               <span class="concept-chip">Concept Demo</span>
@@ -952,7 +1005,7 @@
           </div>
         </article>
 
-        <article class="slide" data-sample="restaurant" aria-roledescription="slide" aria-label="6 of 6: Restaurant sample">
+        <article class="slide" data-sample="restaurant" aria-roledescription="slide" aria-label="6 of 8: Restaurant sample">
           <div class="slide-card">
             <div class="preview site th-restaurant" data-open="restaurant" aria-hidden="true">
               <span class="concept-chip">Concept Demo</span>
@@ -988,14 +1041,76 @@
           </div>
         </article>
 
+        <article class="slide" data-sample="dsignatory" aria-roledescription="slide" aria-label="7 of 8: D Signatory Sample Website">
+          <div class="slide-card">
+            <a class="preview site th-signatory ext-preview" href="https://muse.ai/s/d-signatory-sample-website-xmi6xa1xv4xziqxk/AseXPNtnH1LK1C-Yd9TCC1J9xEJEDYcd6PaWKck1zPk" target="_blank" rel="noopener" draggable="false" aria-label="View the D Signatory Sample Website (opens in a new tab)">
+              <span class="concept-chip">Concept Demo</span>
+              <div class="site-nav">
+                <span class="site-brand"><span class="glyph">D</span><span>D Signatory<small>Sample Website</small></span></span>
+                <span class="site-links"><span>Home</span><span>About</span><span>Contact</span></span>
+                <span class="site-cta">View sample &#8599;</span>
+              </div>
+              <div class="ext-hero">
+                <div class="ext-copy">
+                  <span class="eyebrow">Sample website</span>
+                  <h2><span class="serif">D Signatory</span></h2>
+                  <p>Open the full sample to see the complete website, page by page.</p>
+                  <span class="site-cta">View sample &#8599;</span>
+                </div>
+                <div class="ext-art" aria-hidden="true"><span class="mono-big">D</span><svg class="sig" viewBox="0 0 320 60" fill="none" aria-hidden="true"><path d="M6 44 C60 10 96 58 140 34 C184 10 214 52 258 30 C282 18 300 24 314 16" stroke="#c9a45c" stroke-width="3" stroke-linecap="round"/></svg></div>
+              </div>
+              <div class="price-strip ext-strip"><div><span>Format</span><strong>Sample website</strong></div><div><span>Built for phones</span><strong>Mobile friendly</strong></div><div><span>Clear next step</span><strong>Enquiry ready</strong></div></div>
+            </a>
+            <div class="slide-bar">
+              <div class="who"><h3>D Signatory Sample Website</h3><p>A complete sample website. Open it to see the full design and layout.</p></div>
+              <span class="industry-tag">Sample Website</span>
+              <div class="slide-actions">
+                <a class="btn btn-primary" href="https://muse.ai/s/d-signatory-sample-website-xmi6xa1xv4xziqxk/AseXPNtnH1LK1C-Yd9TCC1J9xEJEDYcd6PaWKck1zPk" target="_blank" rel="noopener">View Sample &#8599;</a>
+                <button type="button" class="btn btn-ghost request-similar" data-request="dsignatory">Request Similar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="slide" data-sample="kkhouse" aria-roledescription="slide" aria-label="8 of 8: KK House Sample Website">
+          <div class="slide-card">
+            <a class="preview site th-kkhouse ext-preview" href="https://muse.ai/s/kkhouse-sample-website-xpxg6zzxuxkxuxrgxv/zTMwD1DoN5y4e9bQxVdeTlB_SqQB6ce8NM2b6Qq5qFY" target="_blank" rel="noopener" draggable="false" aria-label="View the KK House Sample Website (opens in a new tab)">
+              <span class="concept-chip">Concept Demo</span>
+              <div class="site-nav">
+                <span class="site-brand"><span class="glyph">KK</span><span>KK House<small>Sample Website</small></span></span>
+                <span class="site-links"><span>Home</span><span>About</span><span>Contact</span></span>
+                <span class="site-cta">View sample &#8599;</span>
+              </div>
+              <div class="ext-hero">
+                <div class="ext-copy">
+                  <span class="eyebrow">Sample website</span>
+                  <h2>KK <em>House</em></h2>
+                  <p>Open the full sample to see the complete website, page by page.</p>
+                  <span class="site-cta">View sample &#8599;</span>
+                </div>
+                <div class="ext-art" aria-hidden="true"><span class="kk-big">K<em>K</em></span><span class="kk-dot"></span></div>
+              </div>
+              <div class="price-strip ext-strip"><div><span>Format</span><strong>Sample website</strong></div><div><span>Built for phones</span><strong>Mobile friendly</strong></div><div><span>Clear next step</span><strong>Enquiry ready</strong></div></div>
+            </a>
+            <div class="slide-bar">
+              <div class="who"><h3>KK House Sample Website</h3><p>A complete sample website. Open it to see the full design and layout.</p></div>
+              <span class="industry-tag">Sample Website</span>
+              <div class="slide-actions">
+                <a class="btn btn-primary" href="https://muse.ai/s/kkhouse-sample-website-xpxg6zzxuxkxuxrgxv/zTMwD1DoN5y4e9bQxVdeTlB_SqQB6ce8NM2b6Qq5qFY" target="_blank" rel="noopener">View Sample &#8599;</a>
+                <button type="button" class="btn btn-ghost request-similar" data-request="kkhouse">Request Similar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
           </div>
         </div>
         <div class="car-bottom">
-          <div class="dots" id="carDots"><button type="button" class="dot" data-go="0" aria-label="Go to sample 1: Skin Clinic"></button><button type="button" class="dot" data-go="1" aria-label="Go to sample 2: Aesthetic Clinic"></button><button type="button" class="dot" data-go="2" aria-label="Go to sample 3: Dental Clinic"></button><button type="button" class="dot" data-go="3" aria-label="Go to sample 4: Beauty Salon"></button><button type="button" class="dot" data-go="4" aria-label="Go to sample 5: Trades and Home Services"></button><button type="button" class="dot" data-go="5" aria-label="Go to sample 6: Restaurant"></button></div>
+          <div class="dots" id="carDots"><button type="button" class="dot" data-go="0" aria-label="Go to sample 1: Skin Clinic"></button><button type="button" class="dot" data-go="1" aria-label="Go to sample 2: Aesthetic Clinic"></button><button type="button" class="dot" data-go="2" aria-label="Go to sample 3: Dental Clinic"></button><button type="button" class="dot" data-go="3" aria-label="Go to sample 4: Beauty Salon"></button><button type="button" class="dot" data-go="4" aria-label="Go to sample 5: Trades and Home Services"></button><button type="button" class="dot" data-go="5" aria-label="Go to sample 6: Restaurant"></button><button type="button" class="dot" data-go="6" aria-label="Go to sample 7: D Signatory Sample Website"></button><button type="button" class="dot" data-go="7" aria-label="Go to sample 8: KK House Sample Website"></button></div>
           <p class="car-hint">Swipe, drag, or use the arrows</p>
         </div>
       </div>
-      <p class="honest reveal">Every sample is a <strong>Concept Demo</strong> with a fictional business name, built by Tech by CJ. Your website uses your real name, photos, services and prices.</p>
+      <p class="honest reveal">Every sample above is a <strong>Concept Demo</strong> built by Tech by CJ. Your website uses your real name, photos, services and prices.</p>
     </div>
   </section>
 
@@ -1339,14 +1454,16 @@
     dental:{industry:"Dental Clinic",name:"BrightSmile Dental",type:"Dental clinic"},
     beauty:{industry:"Beauty Salon",name:"Velvet & Vine Salon",type:"Beauty salon"},
     trades:{industry:"Trades & Home Services",name:"ProFix Home Services",type:"Trades / home services"},
-    restaurant:{industry:"Restaurant",name:"Ember & Oak Kitchen",type:"Restaurant"}
+    restaurant:{industry:"Restaurant",name:"Ember & Oak Kitchen",type:"Restaurant"},
+    dsignatory:{industry:"Sample Website",name:"D Signatory",type:"Other local service"},
+    kkhouse:{industry:"Sample Website",name:"KK House",type:"Other local service"}
   };
   var track=document.getElementById('carTrack'),
       viewport=document.getElementById('carViewport'),
       slides=track.children, total=slides.length, idx=0,
       dotsWrap=document.getElementById('carDots'), dots=dotsWrap.children,
       nowEl=document.getElementById('carNow'), carNameEl=document.getElementById('carName'),
-      names=["Skin Clinic","Aesthetic Clinic","Dental Clinic","Beauty Salon","Trades & Home Services","Restaurant"];
+      names=["Skin Clinic","Aesthetic Clinic","Dental Clinic","Beauty Salon","Trades & Home Services","Restaurant","D Signatory","KK House"];
   function go(i){
     idx=(i+total)%total;
     track.style.transform='translateX(-'+(idx*100)+'%)';
